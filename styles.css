@@ -1,0 +1,193 @@
+/* ===========================================
+   Soccer Made Simple - shared stylesheet
+   All three pages link to this one file.
+   =========================================== */
+
+/* 1. Color variables
+   Like labeled paint cans: name the color once, use the name everywhere.
+   Change it here and every page updates. */
+:root {
+    --primary: #112B3C;   /* dark navy  - header, footer, headings */
+    --secondary: #238653; /* grass green - buttons, highlights */
+    --accent1: #E6B34A;   /* gold - hover and active link */
+    --accent2: #F5F7F3;   /* off-white - page background */
+}
+
+/* 2. Base page */
+* {
+    box-sizing: border-box; /* padding stays inside an element's width */
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--accent2);
+    color: var(--primary);
+    line-height: 1.6;
+}
+
+h1, h2 {
+    font-weight: bold;
+    color: var(--primary);
+}
+
+img {
+    max-width: 100%; /* images never overflow the screen */
+    height: auto;
+    display: block;
+}
+
+/* 3. Header and navigation */
+header {
+    background-color: var(--primary);
+    display: flex;               /* put logo and nav side by side */
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 10px 30px;
+}
+
+.logo {
+    height: 70px;
+    width: auto;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 14px;
+    margin-left: 8px;
+    border-radius: 5px;
+}
+
+nav a:hover,
+nav a.active {
+    background-color: var(--accent1);
+    color: var(--primary);
+}
+
+/* 4. Main content area */
+main {
+    max-width: 900px;  /* keeps lines from getting too long to read */
+    margin: 0 auto;    /* centers main on the page */
+    padding: 20px;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+main img {
+    border-radius: 8px;
+    margin: 20px 0;
+}
+
+/* Hero = the big welcome section at the top */
+.hero h1 {
+    font-size: 2.4rem;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.hero p {
+    font-size: 1.1rem;
+}
+
+/* Hero box, like the wireframe's top card */
+.hero {
+    background-color: white;
+    border: 1px solid #d5dbd5;
+    border-radius: 8px;
+    padding: 20px 30px;
+}
+
+/* 2x2 grid from the wireframe: each .row holds two boxes side by side */
+.row {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* two equal columns */
+    gap: 20px;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.row img {
+    margin: 0;
+    width: 100%;
+    height: 280px;
+    object-fit: cover; /* crop the photo to fill the box without stretching */
+}
+
+.row section {
+    margin-bottom: 0;
+}
+
+/* Section headings get a green underline */
+h2 {
+    border-bottom: 3px solid var(--secondary);
+    padding-bottom: 5px;
+}
+
+/* 5. Buttons ("Learn the Basics", "Explore Competitions") */
+.button {
+    display: inline-block;
+    background-color: var(--secondary);
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+.button:hover {
+    background-color: var(--accent1);
+    color: var(--primary);
+}
+
+/* 6. Captions (for the images on the child pages) */
+figure {
+    margin: 20px 0;
+}
+
+figcaption {
+    font-style: italic;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+/* 7. Footer */
+footer {
+    background-color: var(--primary);
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+footer nav {
+    margin-bottom: 10px;
+}
+
+footer nav a {
+    font-weight: normal;
+}
+
+/* 8. Small screens (phones)
+   "If the screen is 600px wide or less, use these rules instead." */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column; /* stack logo above nav */
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 4px;
+    }
+
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+
+    .row {
+        grid-template-columns: 1fr; /* stack the boxes in one column on phones */
+    }
+}
