@@ -5,107 +5,128 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Teams & Competitions | Soccer Made Simple</title>
-    <meta name="description" content="Learn about soccer clubs, leagues, international teams, and major soccer competitions.">
+    <meta name="description" content="Learn about soccer teams, leagues, and major competitions.">
     <link rel="stylesheet" href="styles/styles.css">
 </head>
 
 <body>
-    <div id="content">
 
-        <header>
-            <a id="logo_link" href="index.html">
-                <img class="logo" src="images/logo.png" alt="Soccer Made Simple logo">
-            </a>
+    <header>
+        <a id="logo_link" href="index.html">
+            <img class="logo" src="images/logo.png" alt="Soccer Made Simple logo">
+        </a>
 
-            <nav>
-                <a href="index.html">Home</a>
-                <a href="basics.html">Soccer Basics</a>
-                <a href="competitions.html">Teams & Competitions</a>
-            </nav>
-        </header>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="basics.html">Soccer Basics</a>
+            <a href="competitions.html" class="active">Teams & Competitions</a>
+        </nav>
+    </header>
 
-        <main>
+    <main>
 
-            <section class="page-title">
-                <h1>Teams, Leagues, and Big Tournaments</h1>
+        <!-- Page Title and Introduction -->
+        <section class="hero">
+            <h1>Teams, Leagues, and Big Tournaments</h1>
+
+            <p>
+                Soccer is played at both the club and national-team levels.
+                Knowing the difference helps you understand who is playing
+                and what each match means.
+            </p>
+        </section>
+
+        <!-- Club Soccer -->
+        <div class="row">
+
+            <figure>
+                <img src="images/club-stadium.jpg"
+                     alt="A packed soccer stadium during a club soccer match">
+                <figcaption>
+                    Club soccer brings teams and fans together.
+                </figcaption>
+            </figure>
+
+            <section>
+                <h2>Club Soccer</h2>
+
                 <p>
-                    Soccer is played at both the club and national-team levels.
-                    Knowing the difference helps you understand who is playing
-                    and what each match means.
+                    Clubs compete in domestic leagues, where they play
+                    other teams throughout a season. Examples include
+                    the Premier League in England, La Liga in Spain,
+                    and Serie A in Italy. Clubs such as Liverpool,
+                    Barcelona, and Juventus have fans worldwide.
+                    You do not have to choose a favorite team right away.
+                    Watch a few matches and see whose style you enjoy.
                 </p>
             </section>
 
-            <section class="content-section">
-                <figure>
-                    <img src="images/home-stadium.jpg"
-                         alt="A packed soccer stadium during a club soccer match">
-                    <figcaption>Club soccer brings teams and fans together.</figcaption>
-                </figure>
+        </div>
 
-                <div class="section-text">
-                    <h2>Club Soccer</h2>
-                    <p>
-                        Clubs compete in domestic leagues, where they play
-                        other teams throughout a season. Examples include
-                        the Premier League in England, La Liga in Spain,
-                        and Serie A in Italy. Clubs such as Liverpool,
-                        Barcelona, and Juventus have fans worldwide.
-                        You do not have to choose a favorite team right away.
-                        Watch a few matches and see whose style you enjoy.
-                    </p>
-                </div>
-            </section>
+        <!-- International Soccer -->
+        <div class="row">
 
-            <section class="content-section reverse">
-                <div class="section-text">
-                    <h2>International Soccer</h2>
-                    <p>
-                        National teams represent countries rather than clubs.
-                        The FIFA World Cup is one of the biggest events in
-                        soccer and brings national teams together for an
-                        international tournament. Fans often support the
-                        country they are from or one they feel connected to.
-                    </p>
-                </div>
+            <section>
+                <h2>International Soccer</h2>
 
-                <figure>
-                    <img src="images/competitions-international.jpg"
-                         alt="National soccer teams competing in an international match">
-                    <figcaption>International soccer brings countries together.</figcaption>
-                </figure>
-            </section>
-
-            <section class="extra-content">
-                <h2>Other Competitions</h2>
                 <p>
-                    The UEFA Champions League brings leading European clubs
-                    together in a separate competition. This means a club
-                    can play in its national league and in an international
-                    club tournament during the same season.
+                    National teams represent countries rather than clubs.
+                    The FIFA World Cup is one of the biggest events in
+                    soccer and brings national teams together for an
+                    international tournament. Fans often support the
+                    country they are from or one they feel connected to.
                 </p>
-
-                <h2>How to Start Watching</h2>
-                <p>
-                    Pick a team or league, learn a few players' names, and
-                    watch a full match. Pay attention to goals, passing,
-                    and how teams defend. You can learn the more complicated
-                    details over time.
-                </p>
-
-                <a class="button" href="basics.html">Learn the Rules</a>
             </section>
 
-        </main>
+            <figure>
+                <img src="images/international-match.jpg"
+                     alt="National soccer teams competing in an international match">
+                <figcaption>
+                    International soccer brings countries together.
+                </figcaption>
+            </figure>
 
-        <footer>
-            <p>Soccer Made Simple &copy; 2026</p>
-            <nav>
-                <a href="index.html">Home</a>
-                <a href="basics.html">Soccer Basics</a>
-                <a href="competitions.html">Teams & Competitions</a>
-            </nav>
-        </footer>
+        </div>
 
-    </div>
+        <!-- Other Competitions -->
+        <section class="hero">
+
+            <h2>Other Competitions</h2>
+
+            <p>
+                The UEFA Champions League brings leading European clubs
+                together in a separate competition. This means a club
+                can play in its national league and in an international
+                club tournament during the same season.
+            </p>
+
+            <h2>How to Start Watching</h2>
+
+            <p>
+                Pick a team or league, learn a few players' names, and
+                watch a full match. Pay attention to goals, passing,
+                and how teams defend. You can learn the more complicated
+                details over time.
+            </p>
+
+            <a class="button" href="basics.html">Learn the Rules</a>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+
+        <p>Soccer Made Simple &copy; 2026</p>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="basics.html">Soccer Basics</a>
+            <a href="competitions.html">Teams & Competitions</a>
+        </nav>
+
+    </footer>
+
 </body>
 </html>
